@@ -1,0 +1,11 @@
+{
+    "name": "xmind-format-convert",
+    "description": "XMind 格式转换器",
+    "skills": [
+      {
+        "name": "xmind-format-convert",
+        "description": "XMind 格式转换器",
+        "path": "skills/xmind-format-convert"
+      }
+    ]
+  }
