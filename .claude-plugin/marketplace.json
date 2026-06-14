@@ -1,14 +1,16 @@
 {
-    "owner": "123xuxi",
+    "name": "personal-skills",
+    "owner": {
+      "name": "123xuxi"
+    },
     "plugins": [
       {
         "name": "xmind-format-convert",
         "description": "XMind 格式转换器",
+        "source": "./",
+        "strict": false,
         "skills": [
-          {
-            "name": "xmind-format-convert",
-            "path": "skills/xmind-format-convert"
-          }
+          "./skills/xmind-format-convert"
         ]
       }
     ]
